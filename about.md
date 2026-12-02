@@ -48,7 +48,7 @@ permalink: /about/
         <li class="entry">
           <div class="entry-head">
             <span class="entry-name">{% if activity.repository %}<a href="{{ activity.repository }}">{{ activity.title }}</a>{% else %}{{ activity.title }}{% endif %}</span>
-            {% if activity.date %}<span class="entry-period">{{ activity.date | date: "%b %Y" }} – Present</span>{% endif %}
+            {% if activity.date %}<span class="entry-period">{{ activity.date | date: "%b %Y" }}{% if activity.end_date %} – {{ activity.end_date | date: "%b %Y" }}{% else %} – Present{% endif %}</span>{% endif %}
           </div>
           <div class="entry-role">{{ activity.role | default: "Contributor" }}</div>
           <p class="entry-desc">{% if activity.description %}{{ activity.description }}{% else %}{{ activity.content | strip_html | strip }}{% endif %}</p>
