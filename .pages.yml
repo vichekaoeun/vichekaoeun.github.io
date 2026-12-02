@@ -172,8 +172,13 @@ content:
         label: Display order
         type: number
       - name: date
-        label: Contribution date
+        label: Start date
         type: date
+      - name: end_date
+        label: End date
+        type: date
+        required: false
+        description: Leave empty if this contribution is ongoing.
       - name: role
         label: Your role
         type: string

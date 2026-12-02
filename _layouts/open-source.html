@@ -4,7 +4,7 @@ layout: default
 <article class="project-detail">
   <header class="project-detail-header">
     <a class="back-link" href="{{ '/open-source/' | relative_url }}">← All open source</a>
-    <p class="eyebrow">{% if page.date %}{{ page.date | date: "%B %-d, %Y" }} · {% endif %}{{ page.role }}</p>
+    <p class="eyebrow">{% if page.date %}{{ page.date | date: "%B %-d, %Y" }}{% if page.end_date %} – {{ page.end_date | date: "%B %-d, %Y" }}{% endif %} · {% endif %}{{ page.role }}</p>
     <h1>{{ page.title }}</h1>
     <p class="project-summary">{{ page.description }}</p>
     <div class="project-actions">
